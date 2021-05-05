@@ -1,4 +1,11 @@
-> **Current Version**: 1.2.0
+> **Current Version**: 1.2.1
+
+***
+
+Website: https://ilox.rocks  
+Discord: https://discord.gg/NDv2HdmTAD
+
+***
 
 ## What is this?
 
